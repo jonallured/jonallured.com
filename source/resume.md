@@ -30,6 +30,11 @@ to know when to make the "boring" choice.
 
 ## Employment History
 
+LineLeap, _remote_ (2026-present)
+
+* __Staff Software Engineer:__ (2026-present) Joined to build new features and
+  services for venues and their nightlife customers.
+
 Shopify, _remote_ (2025-2026)
 
 * __Senior Engineer:__ (2025-2026) Used AI tools to augment the army of
